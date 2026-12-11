@@ -1,0 +1,25 @@
+PsorLink
+Copyright (c) 2026 Ken. All rights reserved.
+
+This software and its source code are proprietary and confidential.
+No part of the source code may be copied, modified, published, distributed,
+sublicensed or sold without the copyright holder's written permission.
+
+Use of the released program: anyone who receives a copy of the released
+PsorLink program (PsorLink.exe and its companion tools) from the copyright
+holder, directly or as passed on by a friend, may install and use it free of
+charge for personal, non-commercial play. You may pass an unmodified copy on
+to friends for the same purpose. You may not modify, reverse engineer
+(except as the law allows), or sell it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Unreal Tournament 3 is a trademark of Epic Games, Inc. PsorLink is not made,
+endorsed or supported by Epic Games.
+
+Parts of PsorLink are third-party code under their own licences; see
+THIRD-PARTY-NOTICES.md. Those licences, not this one, apply to those parts.
